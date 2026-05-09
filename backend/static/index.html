@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>cex</title>
+  <style>
+    body {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: #0b0d10;
+      color: #e6e6e6;
+      max-width: 720px;
+      margin: 4rem auto;
+      padding: 0 1.5rem;
+      line-height: 1.5;
+    }
+    h1 { color: #6cf; margin: 0 0 1rem; }
+    code { background: #1a1d22; padding: 2px 6px; border-radius: 4px; }
+    a { color: #6cf; }
+    .grid { display: grid; grid-template-columns: max-content 1fr; gap: 0.25rem 1rem; margin: 1rem 0; }
+    .grid > div:nth-child(odd) { color: #8aa; }
+  </style>
+</head>
+<body>
+  <h1>cex backend</h1>
+  <p>Server is running. Replace this page with your real frontend.</p>
+
+  <h2>API</h2>
+  <div class="grid">
+    <div>POST</div><div><code>/api/auth/register</code></div>
+    <div>POST</div><div><code>/api/auth/login</code></div>
+    <div>GET</div> <div><code>/api/markets</code></div>
+    <div>GET</div> <div><code>/api/markets/{symbol}</code></div>
+    <div>GET</div> <div><code>/api/markets/{symbol}/ticker</code></div>
+    <div>GET</div> <div><code>/api/orderbook/{symbol}</code></div>
+    <div>GET</div> <div><code>/api/trades/{symbol}</code></div>
+    <div>GET</div> <div><code>/api/user/me</code></div>
+    <div>GET</div> <div><code>/api/user/balances</code></div>
+    <div>GET</div> <div><code>/api/user/orders</code></div>
+    <div>POST</div><div><code>/api/orders</code></div>
+    <div>DELETE</div><div><code>/api/orders/{id}</code></div>
+    <div>POST</div><div><code>/api/wallet/deposit</code></div>
+    <div>POST</div><div><code>/api/wallet/withdraw</code></div>
+  </div>
+
+  <p>See <code>server.go</code> for the full route map.</p>
+</body>
+</html>
